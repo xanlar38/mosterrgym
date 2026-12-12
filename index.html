@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monster Gym Fitness — Əhmədli, Bakı</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><a href="#top" class="logo disp"><img src="logo.jpg" alt="">Monster <b>Gym</b></a><div class="lang"><button data-l="az">AZ</button><button data-l="ru">RU</button><button data-l="en">EN</button></div></div><nav><a href="#top" data-t="nHome"></a><a href="#plans" data-t="nPlans"></a><a href="#muscles" data-t="nTrain"></a><a href="#trainers" data-t="nCo"></a><a href="#gallery" data-t="nGal"></a><a href="#contact" data-t="nCon"></a></nav></header>
+<main id="top">
+<div class="hero"><div class="wrap">
+<div class="status" id="status"><i class="dot"></i><span id="stxt"></span></div>
+<h1><b data-t="h1"></b><span data-t="h2"></span></h1>
+<p class="sub" data-t="sub"></p>
+<div class="row"><a class="btn" href="#finder" data-t="cta"></a><a class="btn ghost" href="#plans" data-t="cta2"></a></div>
+</div></div>
+<div class="tape" aria-hidden="true"><div id="tape"></div></div>
+
+<section id="plans"><div class="wrap rv">
+<h2 data-t="plT"></h2><p class="lead" data-t="plS"></p>
+<div class="grid" id="cards"></div>
+<div class="banner" data-t="stud"></div>
+</div></section><section id="finder"><div class="wrap rv">
+<h2 data-t="fT"></h2><p class="lead" data-t="fS"></p>
+<div class="two"><div class="card" id="quiz"></div><div class="card result" id="res" aria-live="polite"></div></div>
+</div></section><section id="muscles"><div class="wrap rv">
+<h2 data-t="mT"></h2><p class="lead" data-t="mS"></p>
+<div class="two">
+<div class="card"><svg viewBox="0 0 220 330" style="max-height:390px" aria-label="body">
+<circle cx="110" cy="30" r="22" fill="#33333c"/>
+<g class="m" data-m="shoulders"><ellipse cx="67" cy="75" rx="19" ry="17"/><ellipse cx="153" cy="75" rx="19" ry="17"/></g>
+<g class="m" data-m="chest"><path d="M84 64h25v45q-30 5-33-20z"/><path d="M136 64h-25v45q30 5 33-20z"/></g>
+<g class="m" data-m="arms"><path d="M50 88l24 5-10 50-22-5zM40 143l21 5-15 47-15-5zM170 88l-24 5 10 50 22-5zM180 143l-21 5 15 47 15-5z"/></g>
+<g class="m" data-m="core"><path d="M82 112h56l-8 60H90z"/></g>
+<g class="m" data-m="legs"><path d="M89 176h20l-4 82H78zM131 176h-20l4 82h27zM79 262h25l-6 60H84zM141 262h-25l6 60h14z"/></g>
+</svg></div>
+<div class="card"><h3 id="mName" style="font-size:30px;margin-bottom:8px"></h3><ul class="ex" id="ex"></ul><p class="note" data-t="mN"></p></div>
+</div></div></section><section id="plates"><div class="wrap rv">
+<h2 data-t="bT"></h2><p class="lead" data-t="bS"></p>
+<div class="card">
+<div class="kg"><span id="kg"></span> <span data-t="kgU"></span></div>
+<div class="bar" id="bar"></div>
+<input type="range" id="rng" min="20" max="200" step="2.5" value="60" aria-label="kg">
+<p class="note" id="side" style="text-align:center"></p>
+</div></div></section><section id="trainers"><div class="wrap"><h2 data-t="nCo"></h2><p class="lead" data-t="coS"></p><div class="grid" id="coaches"></div></div></section><section id="gallery"><div class="wrap"><h2 data-t="nGal"></h2><p class="lead" data-t="galS"></p><div class="gal"><button type="button"><img src="facade.jpg" alt="Monster Gym"></button><button type="button"><img src="hall.jpg" alt="Monster Gym"></button><button type="button"><img src="logo.jpg" alt="Monster Gym"></button></div></div></section><dialog id="lb"><img id="big" alt=""></dialog><section id="contact"><div class="wrap rv">
+<h2 data-t="cT"></h2><p class="lead" data-t="cS"></p>
+<div class="two">
+<form class="card" id="form">
+<label><span data-t="fName"></span><input type="text" id="nm" required></label>
+<label><span data-t="fPack"></span><select id="sel"></select></label>
+<button class="btn" style="width:100%" data-t="send"></button>
+<p class="note" data-t="waN"></p>
+</form>
+<div class="card info">
+<p><b data-t="iH"></b><span data-t="iHv"></span></p>
+<p><b data-t="iA"></b><span data-t="iAv"></span></p>
+<p><b data-t="iP"></b><a href="tel:+994555533305">+994 55 553 33 05</a><br><a href="tel:+994502400191">+994 50 240 01 91</a></p>
+<div class="row" style="margin-top:16px">
+<a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/xbTkj68pLcAxbf5A9" data-t="map"></a>
+<a class="btn ghost" target="_blank" rel="noopener" href="https://instagram.com/monster_gym_fitness">Instagram</a>
+</div></div></div></div></section>
+</main>
+<footer><div class="wrap">Monster Gym Fitness · <span data-t="demo"></span></div></footer>
+<div class="dock"><a class="btn ghost" href="tel:+994555533305" data-t="call"></a><a class="btn" id="wa" target="_blank" rel="noopener">WhatsApp</a></div>
+
+<script src="app.js"></script>
+</body>
+</html>
